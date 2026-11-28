@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <style>
+      body{
+        background-color: #212121;
+        color: #fff;
+      }
+      .center{
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      #banner{
+
+      }
+      #clock{
+        height: 50px;
+        width: 50px;
+        background-color: orange;
+        padding: 70px;
+        margin-top: 10px;
+        border-radius: 50%;
+      }
+      </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="center">
+    <div id="banner"><span> Local Time is displayed here</span></div>
+    <div id="clock"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
